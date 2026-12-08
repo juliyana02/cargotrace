@@ -1,0 +1,9 @@
+/vendor
+/node_modules
+.env
+.env.backup
+/database/*.sqlite
+.phpunit.result.cache
+.idea
+.vscode
+Thumbs.db
